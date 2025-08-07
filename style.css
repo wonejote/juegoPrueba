@@ -1,0 +1,13 @@
+.jugador{
+    width: 64px;
+    height: 64px;
+    background-color: red;
+    transition: .1s;
+    display:inline-block;
+}
+.pantalla{
+    width: 640px;
+    height: 640px;
+    border: 1px solid black;
+    position: relative;
+}
